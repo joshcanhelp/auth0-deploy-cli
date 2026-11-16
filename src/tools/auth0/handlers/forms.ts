@@ -29,7 +29,7 @@ export const schema = {
 };
 
 export default class FormsHandler extends DefaultHandler {
-  existing: Asset;
+  declare existing: Asset;
 
   constructor(options: DefaultHandler) {
     super({

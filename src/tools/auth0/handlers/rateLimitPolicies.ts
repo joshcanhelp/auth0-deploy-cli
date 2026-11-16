@@ -59,7 +59,7 @@ export const schema = {
 };
 
 export default class RateLimitPoliciesHandler extends DefaultAPIHandler {
-  existing: RateLimitPolicy[] | null;
+  declare existing: RateLimitPolicy[] | null;
 
   constructor(config: DefaultAPIHandler) {
     super({

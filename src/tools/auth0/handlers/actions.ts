@@ -91,7 +91,7 @@ export function isMarketplaceAction(action: Action): boolean {
 }
 
 export default class ActionHandler extends DefaultAPIHandler {
-  existing: Action[] | null;
+  declare existing: Action[] | null;
 
   constructor(options: DefaultAPIHandler) {
     super({

@@ -25,7 +25,7 @@ const isFeatureUnavailableError = (err) => {
 };
 
 export default class GuardianPhoneSelectedProviderHandler extends DefaultHandler {
-  existing: Asset;
+  declare existing: Asset;
 
   constructor(options) {
     super({

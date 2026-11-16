@@ -459,7 +459,7 @@ export const schema = {
 
 export type Theme = Management.GetBrandingThemeResponseContent;
 export default class ThemesHandler extends DefaultHandler {
-  existing: Theme[] | null;
+  declare existing: Theme[] | null;
 
   constructor(options: DefaultHandler) {
     super({

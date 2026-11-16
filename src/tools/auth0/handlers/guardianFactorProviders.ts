@@ -26,7 +26,7 @@ export const schema = {
 };
 
 export default class GuardianFactorProvidersHandler extends DefaultHandler {
-  existing: Asset[];
+  declare existing: Asset[];
 
   constructor(options: DefaultHandler) {
     super({

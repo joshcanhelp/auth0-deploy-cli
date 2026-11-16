@@ -124,7 +124,7 @@ type OrgClientAssociation = {
 };
 
 export default class OrganizationsHandler extends DefaultHandler {
-  existing: Asset[];
+  declare existing: Asset[];
 
   formattedClientGrants: FormattedClientGrants[];
 

@@ -32,7 +32,7 @@ export const schema = {
 
 type Role = Management.GetRoleResponseContent;
 export default class RolesHandler extends DefaultHandler {
-  existing: Asset[];
+  declare existing: Asset[];
 
   constructor(config: DefaultHandler) {
     super({

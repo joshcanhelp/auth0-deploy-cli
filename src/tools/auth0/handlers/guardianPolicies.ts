@@ -19,7 +19,7 @@ export const schema = {
 };
 
 export default class GuardianPoliciesHandler extends DefaultHandler {
-  existing: {
+  declare existing: {
     policies: string[];
   };
 

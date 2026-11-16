@@ -55,7 +55,7 @@ export const schema = {
 type Rule = Management.Rule;
 
 export default class RulesHandler extends DefaultHandler {
-  existing: Asset[];
+  declare existing: Asset[];
 
   constructor(options: DefaultHandler) {
     super({

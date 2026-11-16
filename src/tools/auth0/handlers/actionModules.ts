@@ -43,7 +43,7 @@ export const schema = {
 export type ActionModule = Management.ActionModuleListItem;
 
 export default class ActionModulesHandler extends DefaultAPIHandler {
-  existing: ActionModule[] | null;
+  declare existing: ActionModule[] | null;
 
   constructor(options: DefaultAPIHandler) {
     super({

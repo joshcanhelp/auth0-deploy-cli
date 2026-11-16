@@ -104,7 +104,7 @@ export const schema = {
 
 export type PhoneProvider = Management.GetBrandingPhoneProviderResponseContent;
 export default class PhoneProviderHandler extends DefaultHandler {
-  existing: PhoneProvider[] | null;
+  declare existing: PhoneProvider[] | null;
 
   constructor(options: DefaultHandler) {
     super({

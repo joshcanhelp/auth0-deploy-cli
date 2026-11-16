@@ -225,7 +225,7 @@ export const schema = {
 };
 
 export default class NetworkACLsHandler extends DefaultAPIHandler {
-  existing: NetworkACL[] | null;
+  declare existing: NetworkACL[] | null;
 
   constructor(config: DefaultAPIHandler) {
     super({

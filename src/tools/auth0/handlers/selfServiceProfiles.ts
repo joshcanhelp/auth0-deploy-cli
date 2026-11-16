@@ -105,7 +105,7 @@ export const schema = {
 };
 
 export default class SelfServiceProfileHandler extends DefaultAPIHandler {
-  existing: SsProfileWithCustomText[];
+  declare existing: SsProfileWithCustomText[];
 
   constructor(config: DefaultAPIHandler) {
     super({

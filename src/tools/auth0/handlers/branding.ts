@@ -22,7 +22,7 @@ export const schema = {
 };
 
 export default class BrandingHandler extends DefaultHandler {
-  existing: Asset;
+  declare existing: Asset;
 
   constructor(options: DefaultHandler) {
     super({

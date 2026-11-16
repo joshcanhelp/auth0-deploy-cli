@@ -417,7 +417,7 @@ export const processConnectionEnabledClients = async (
 };
 
 export default class ConnectionsHandler extends DefaultAPIHandler {
-  existing: Connection[] | null;
+  declare existing: Connection[] | null;
 
   scimHandler: ScimHandler;
 

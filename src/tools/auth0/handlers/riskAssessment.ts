@@ -35,7 +35,7 @@ export type RiskAssessment = {
 };
 
 export default class RiskAssessmentHandler extends DefaultAPIHandler {
-  existing: RiskAssessment;
+  declare existing: RiskAssessment;
 
   constructor(config: DefaultAPIHandler) {
     super({

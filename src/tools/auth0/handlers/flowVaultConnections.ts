@@ -45,7 +45,7 @@ export const getAllFlowConnections = async (
 };
 
 export default class FlowVaultHandler extends DefaultHandler {
-  existing: Asset;
+  declare existing: Asset;
 
   constructor(options: DefaultHandler) {
     super({

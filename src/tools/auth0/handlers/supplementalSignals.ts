@@ -16,7 +16,7 @@ export const schema = {
 export type SupplementalSignals = Management.GetSupplementalSignalsResponseContent;
 
 export default class SupplementalSignalsHandler extends DefaultHandler {
-  existing: SupplementalSignals | null;
+  declare existing: SupplementalSignals | null;
 
   constructor(options: DefaultHandler) {
     super({

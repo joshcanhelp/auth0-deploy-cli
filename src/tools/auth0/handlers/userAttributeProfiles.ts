@@ -224,7 +224,7 @@ export const getUserAttributeProfiles = async (
 };
 
 export default class UserAttributeProfilesHandler extends DefaultAPIHandler {
-  existing: UserAttributeProfile[];
+  declare existing: UserAttributeProfile[];
 
   constructor(options: DefaultAPIHandler) {
     super({

@@ -241,7 +241,7 @@ export const getConnectionProfile = async (
 };
 
 export default class ConnectionProfilesHandler extends DefaultAPIHandler {
-  existing: ConnectionProfile[];
+  declare existing: ConnectionProfile[];
 
   constructor(config: DefaultAPIHandler) {
     super({

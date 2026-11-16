@@ -36,7 +36,7 @@ export const schema = {
 };
 
 export default class TokenExchangeProfilesHandler extends DefaultHandler {
-  existing: TokenExchangeProfile[];
+  declare existing: TokenExchangeProfile[];
 
   private actions: Action[] | null;
 

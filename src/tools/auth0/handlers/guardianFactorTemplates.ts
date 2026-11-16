@@ -16,7 +16,7 @@ export const schema = {
 };
 
 export default class GuardianFactorTemplatesHandler extends DefaultHandler {
-  existing: Asset[];
+  declare existing: Asset[];
 
   constructor(options) {
     super({

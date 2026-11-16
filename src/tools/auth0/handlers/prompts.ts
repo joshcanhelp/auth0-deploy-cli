@@ -322,7 +322,7 @@ export type Prompts = Partial<
 >;
 
 export default class PromptsHandler extends DefaultHandler {
-  existing: Prompts;
+  declare existing: Prompts;
 
   private IsFeatureSupported: boolean = true;
 

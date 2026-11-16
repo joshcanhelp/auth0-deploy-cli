@@ -190,7 +190,7 @@ export type AttackProtection = {
 };
 
 export default class AttackProtectionHandler extends DefaultAPIHandler {
-  existing: AttackProtection | null;
+  declare existing: AttackProtection | null;
 
   constructor(config: DefaultAPIHandler) {
     super({

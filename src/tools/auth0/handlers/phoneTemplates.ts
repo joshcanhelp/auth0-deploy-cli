@@ -55,7 +55,7 @@ export const schema = {
 };
 
 export default class PhoneTemplatesHandler extends DefaultHandler {
-  existing: PhoneTemplate[];
+  declare existing: PhoneTemplate[];
 
   constructor(options: DefaultHandler) {
     super({

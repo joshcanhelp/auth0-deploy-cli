@@ -640,7 +640,7 @@ const stripTokenVaultPrivilegedAccessOnWrite = (client: Client): Client => {
 };
 
 export default class ClientHandler extends DefaultAPIHandler {
-  existing: Client[];
+  declare existing: Client[];
 
   constructor(config: DefaultAPIHandler) {
     super({

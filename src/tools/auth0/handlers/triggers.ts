@@ -30,7 +30,7 @@ function isActionsDisabled(err): boolean {
 }
 
 export default class TriggersHandler extends DefaultHandler {
-  existing: {
+  declare existing: {
     [key: string]: {
       action_name: string;
       display_name: string;

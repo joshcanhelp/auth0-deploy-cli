@@ -91,7 +91,7 @@ export const schema = {
 };
 
 export default class ResourceServersHandler extends DefaultHandler {
-  existing: ResourceServer[];
+  declare existing: ResourceServer[];
 
   constructor(options: DefaultHandler) {
     super({

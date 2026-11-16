@@ -50,7 +50,7 @@ export const schema = {
 export type ClientGrant = Management.ClientGrantResponseContent;
 
 export default class ClientGrantsHandler extends DefaultHandler {
-  existing: ClientGrant[] | null;
+  declare existing: ClientGrant[] | null;
 
   constructor(config: DefaultAPIHandler) {
     super({

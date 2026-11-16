@@ -38,7 +38,7 @@ export const schema = {
 export type EventStream = Management.EventStreamResponseContent;
 
 export default class EventStreamsHandler extends DefaultAPIHandler {
-  existing: Asset[] | null;
+  declare existing: Asset[] | null;
 
   private actions: Action[] | null = null;
 

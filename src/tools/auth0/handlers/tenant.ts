@@ -185,7 +185,7 @@ export const removeUnallowedTenantFlags = (
 };
 
 export default class TenantHandler extends DefaultHandler {
-  existing: Tenant;
+  declare existing: Tenant;
 
   constructor(options: DefaultHandler) {
     super({

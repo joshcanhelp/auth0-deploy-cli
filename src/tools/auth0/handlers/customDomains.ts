@@ -54,7 +54,7 @@ export const schema = {
 type CustomDomain = Management.CustomDomain;
 
 export default class CustomDomainsHadnler extends DefaultAPIHandler {
-  existing: CustomDomain[] | null;
+  declare existing: CustomDomain[] | null;
 
   constructor(config: DefaultAPIHandler) {
     super({

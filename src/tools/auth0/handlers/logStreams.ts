@@ -56,7 +56,7 @@ export type LogStream = {
 };
 
 export default class LogStreamsHandler extends DefaultAPIHandler {
-  existing: Asset[] | null;
+  declare existing: Asset[] | null;
 
   constructor(config: DefaultAPIHandler) {
     super({
