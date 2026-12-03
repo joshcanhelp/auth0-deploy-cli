@@ -1,3 +1,5 @@
+#!/usr/bin/env sh
+
 npm run format
 npm run lint:fix
 npx pretty-quick --staged
@@ -5,4 +7,8 @@ npx pretty-quick --staged
 # Add back modified files to staging
 git add -u
 
-npx tsc --noEmit # Ensure that code compiles
+# lib/ is committed (not built on install - see "prepare" in package.json) so this
+# package can be installed as a git dependency without needing a build step. Rebuild
+# it here and stage the result so it never falls out of sync with src/.
+npm run build
+git add lib

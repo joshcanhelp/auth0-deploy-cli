@@ -980,8 +980,7 @@ describe('#resourceServers handler', () => {
             return Promise.resolve({ data });
           },
           delete: () => Promise.resolve({ data: [] }),
-          list: (params) =>
-            mockPagedData(params, 'resource_servers', [existingResourceServer]),
+          list: (params) => mockPagedData(params, 'resource_servers', [existingResourceServer]),
         },
         pool,
       };
